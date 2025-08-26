@@ -1,0 +1,11 @@
+<div class="container">
+  <h2>Agente de IA para Marketing</h2>
+  <textarea [(ngModel)]="prompt" rows="5" placeholder="Escreva o prompt aqui..."></textarea>
+  <button (click)="gerar()" [disabled]="carregando">Gerar Conteúdo</button>
+
+  <div *ngIf="carregando">Gerando resposta...</div>
+  <div *ngIf="resposta" class="resposta">
+    <h3>Resposta:</h3>
+    <p>{{ resposta }}</p>
+  </div>
+</div>
